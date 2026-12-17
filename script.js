@@ -1,10 +1,13 @@
-function addtask()
+function addTask()
 {
   let task=document.getElementBYID("taskinput").value;
   if (task==="")
   {
     alert("please enter a task!");
   }else{
-    alert("your task is:" +task):
+    let li=document.getElement("li");
+    li.textcontent=task;
+    document.getElementBYID("tasklist").appendChild(li);
+    document.getElementBYID("taskInput").value="";
   }
 }

@@ -1,13 +1,16 @@
 function addTask()
 {
-  let task=document.getElementBYID("taskinput").value;
+  const input=document.getElementBYID("taskInput");
+  const tasklist=document.getElementBYID("taskInput");
+  const task=input.value.trim();
   if (task==="")
   {
-    alert("please enter a task!");
-  }else{
-    let li=document.getElement("li");
-    li.textcontent=task;
-    document.getElementBYID("tasklist").appendChild(li);
-    document.getElementBYID("taskInput").value="";
+    alert("please enetr the task");
+    return;
   }
-}
+    const li=document.createElement("li");
+    li.textcontent=task;
+    tasklist.appendChild(li);
+    input.value="";
+  }
+

@@ -1,7 +1,7 @@
 function addTask()
 {
-  const input=document.getElementBYID("taskInput");
-  const tasklist=document.getElementBYID("taskInput");
+  const input=document.getElementByID("taskinput");
+  const tasklist=document.getElementByID("tasklist");
   const task=input.value.trim();
   if (task==="")
   {
@@ -9,7 +9,7 @@ function addTask()
     return;
   }
     const li=document.createElement("li");
-    li.textcontent=task;
+    li.textContent=task;
     tasklist.appendChild(li);
     input.value="";
   }

@@ -12,7 +12,7 @@ function addTask() {
         return;
     }
 
-    const li = document.createElement("li");
+ const li = document.createElement("li");
 
     li.textContent = task;
 
